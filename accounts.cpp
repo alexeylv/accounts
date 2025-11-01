@@ -1,6 +1,4 @@
 ﻿
-
-
 #include <iostream>
 #include <string>
 #include <windows.h>  // Для SetConsoleCP/SetConsoleOutputCP
